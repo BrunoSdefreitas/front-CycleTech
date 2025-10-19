@@ -1,0 +1,15 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Circle part of the logo -->
+    <circle cx="30" cy="30" r="25" fill="#FF6B00"/>
+    
+    <!-- Text part -->
+    <path d="M70 40h-2V20h2zm10 0c-1.1 0-2-.9-2-2V22c0-1.1.9-2 2-2s2 .9 2 2v16c0 1.1-.9 2-2 2zm20-20v18c0 1.1-.9 2-2 2s-2-.9-2-2V22c0-1.1.9-2 2-2s2 .9 2 2zm10 0v18c0 1.1-.9 2-2 2s-2-.9-2-2V22c0-1.1.9-2 2-2s2 .9 2 2zm30 0v18c0 1.1-.9 2-2 2s-2-.9-2-2V22c0-1.1.9-2 2-2s2 .9 2 2z" fill="#333333"/>
+    
+    <!-- Tech text -->
+    <path d="M140 40V20h40c1.1 0 2 .9 2 2v16c0 1.1-.9 2-2 2h-40z" fill="#FF6B00"/>
+    <text x="145" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">Tech</text>
+    
+    <!-- Cycling icon inside the circle -->
+    <path d="M20 30c0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10-10-4.5-10-10z" fill="white"/>
+    <path d="M30 25v10M25 30h10" stroke="#FF6B00" stroke-width="2"/>
+</svg>

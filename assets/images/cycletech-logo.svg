@@ -1,0 +1,8 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="25" cy="25" r="20" fill="#FF6B00"/>
+    <path d="M25 15 C30 15 33 20 33 25" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M33 25 C33 30 28 33 25 33" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M25 33 C20 33 17 28 17 25" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M17 25 C17 20 22 17 25 17" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <text x="60" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333">CycleTech</text>
+</svg>

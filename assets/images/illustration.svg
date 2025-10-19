@@ -1,0 +1,39 @@
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background shapes -->
+    <path d="M50,380 Q150,350 250,380 T450,380" fill="#E6F3FF"/>
+    
+    <!-- Person 1 (left) -->
+    <g transform="translate(100,150)">
+        <!-- Body -->
+        <path d="M0,100 Q50,80 100,100" fill="#4285F4"/>
+        <!-- Head -->
+        <circle cx="50" cy="50" r="30" fill="#FFB74D"/>
+        <!-- Arms -->
+        <path d="M30,90 L10,120 M70,90 L90,120" stroke="#4285F4" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Person 2 (middle) -->
+    <g transform="translate(250,100)">
+        <!-- Body -->
+        <path d="M0,100 Q50,80 100,100" fill="#FF6B00"/>
+        <!-- Head -->
+        <circle cx="50" cy="50" r="30" fill="#FFB74D"/>
+        <!-- Arms -->
+        <path d="M30,90 L10,120 M70,90 L90,120" stroke="#FF6B00" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Person 3 (right) -->
+    <g transform="translate(400,150)">
+        <!-- Body -->
+        <path d="M0,100 Q50,80 100,100" fill="#34A853"/>
+        <!-- Head -->
+        <circle cx="50" cy="50" r="30" fill="#FFB74D"/>
+        <!-- Arms -->
+        <path d="M30,90 L10,120 M70,90 L90,120" stroke="#34A853" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Decorative elements -->
+    <circle cx="150" cy="50" r="20" fill="#E6F3FF"/>
+    <circle cx="450" cy="70" r="15" fill="#FFE0B2"/>
+    <circle cx="350" cy="30" r="10" fill="#BBDEFB"/>
+</svg>
